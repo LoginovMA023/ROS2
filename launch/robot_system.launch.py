@@ -23,7 +23,7 @@ def generate_launch_description():
         
         if mode_value == 'fast':
             pub_node = Node(
-                package='super_Loginov_MA_2026_study_pkg',
+                package='Loginov_MA_2026_study_pkg',
                 executable='even_number_publisher',
                 name='even_pub',
                 output='screen',
@@ -35,7 +35,7 @@ def generate_launch_description():
             )
         else:  # slow
             pub_node = Node(
-                package='super_Loginov_MA_2026_study_pkg',
+                package='Loginov_MA_2026_study_pkg',
                 executable='even_number_publisher',
                 name='even_pub',
                 output='screen',
@@ -47,7 +47,7 @@ def generate_launch_description():
             )
         
         listener_node = Node(
-            package='super_Loginov_MA_2026_study_pkg',
+            package='Loginov_MA_2026_study_pkg',
             executable='overflow_listener',
             name='overflow_listener',
             output='screen',

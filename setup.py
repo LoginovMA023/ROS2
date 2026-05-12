@@ -1,7 +1,7 @@
 from setuptools import find_packages, setup
 import os
 from glob import glob
-package_name = 'super_Loginov_MA_2026_study_pkg'
+package_name = 'Loginov_MA_2026_study_pkg'
 
 setup(
     name=package_name,
@@ -26,11 +26,11 @@ setup(
     },
         entry_points={
         'console_scripts': [
-            'time_printer = super_Loginov_MA_2026_study_pkg.time_printer:main',
-            'even_number_publisher = super_Loginov_MA_2026_study_pkg.even_number_publisher:main',
-            'overflow_listener = super_Loginov_MA_2026_study_pkg.overflow_listener:main',
-	    'turtle_tf_broadcaster = super_Loginov_MA_2026_study_pkg.turtle_tf_broadcaster:main',
-            'turtle_tf_listener = super_Loginov_MA_2026_study_pkg.turtle_tf_listener:main',
+            'time_printer = Loginov_MA_2026_study_pkg.time_printer:main',
+            'even_number_publisher = Loginov_MA_2026_study_pkg.even_number_publisher:main',
+            'overflow_listener = Loginov_MA_2026_study_pkg.overflow_listener:main',
+	    'turtle_tf_broadcaster = Loginov_MA_2026_study_pkg.turtle_tf_broadcaster:main',
+            'turtle_tf_listener = Loginov_MA_2026_study_pkg.turtle_tf_listener:main',
         ],
     },
 )
